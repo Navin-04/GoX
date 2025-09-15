@@ -1,0 +1,13 @@
+# Netlify configuration for Go-X Recruiter
+[build]
+  publish = "build"
+  command = "npm run build"
+
+[dev]
+  command = "npm start"
+  port = 4028
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
